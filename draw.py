@@ -254,7 +254,7 @@ def main():
     # Masthead
     d.rectangle([0, 0, W, 86], fill=NAVY)
     d.text((18, 8), "THE WORLD IN ONE DAY", font=font(SERIFB, 38), fill=(255, 255, 255))
-    d.text((18, 52), "Sunday 29 November 2026  ·  40 stories  ·  every one first reported today", font=font(SANS, 15), fill=(210, 220, 240))
+    d.text((18, 52), "Sunday 29 November 2026  ·  40 stories  ·  each first reported today", font=font(SANS, 15), fill=(210, 220, 240))
     d.text((W - 150, 14), "29 NOV", font=font(SANSB, 30), fill=GOLD)
     d.text((W - 150, 50), "2026 · SUNDAY", font=font(SANSB, 13), fill=(255, 255, 255))
     d.rectangle([0, 86, W, 92], fill=RED)
